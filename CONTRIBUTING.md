@@ -1,19 +1,15 @@
 # Contributing to Relay
 
-I built Relay around my own habits, so I’d love to hear how it fits into yours.
+I made Relay for my own menu bar. If it’s in yours too, that’s pretty cool.
 
-If you have an idea or something feels off, please [open an issue](https://github.com/SI-RUI-ZHANG/Relay-pre-public/issues/new). You don’t have to know whether it’s a bug. Even a note like “I picked an account and couldn’t tell if Relay had switched yet” helps.
+If there’s something you wish it did (or something you wish it *didn’t* do), [let me know](https://github.com/SI-RUI-ZHANG/Relay-pre-public/issues/new). PRs are welcome too.
 
-Relay is a small project I work on in my spare time. I’ll do my best to help, but I can’t promise a quick reply or a fix for every issue.
-
-Please leave account details, credentials, logs, and conversations out of public posts. For security concerns, [contact me privately](SECURITY.md#reporting-a-problem).
-
-## If you’d like to send a pull request
-
-A short note about what you changed and how you tested it helps me review your code.
+I work on Relay in my spare time, so I might be slow to reply. I’ll do what I can.
 
 <details>
-<summary>Building and testing on a Mac</summary>
+<summary>Sending a pull request?</summary>
+
+A quick note about what you changed and how you tested it helps.
 
 You’ll need macOS 14 or later and Swift 6. Run `make test` for the local suite or `bash Scripts/test.sh --filter <name>` for a single test. If you’re fixing a bug, a test that reproduces it is especially helpful.
 
@@ -24,3 +20,5 @@ For changes to sign-in, switching, or auto-resume, read [how Relay handles accou
 [Architecture](docs/ARCHITECTURE.md) · [Packaging](docs/RELEASING.md)
 
 </details>
+
+<sub>Please keep account details, credentials, logs, and chats out of public posts. [Report security issues privately](SECURITY.md#reporting-a-problem).</sub>
