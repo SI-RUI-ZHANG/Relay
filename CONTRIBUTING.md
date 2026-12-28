@@ -2,7 +2,7 @@
 
 I made Relay for my own menu bar. If it’s in yours too, that’s pretty cool.
 
-If there’s something you wish it did (or something you wish it *didn’t* do), [let me know](https://github.com/SI-RUI-ZHANG/Relay-pre-public/issues/new). PRs are welcome too.
+If there’s something you wish it did (or something you wish it *didn’t* do), [let me know](https://github.com/SI-RUI-ZHANG/Relay/issues/new). PRs are welcome too.
 
 I work on Relay in my spare time, so I might be slow to reply. I’ll do what I can.
 

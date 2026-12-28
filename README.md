@@ -72,7 +72,7 @@ Relay skips chats where youâ€™ve already started a new turn or queued a message.
 
 ## Installation
 
-[Download the DMG from Releases](https://github.com/SI-RUI-ZHANG/Relay-pre-public/releases), open it, and drag **Relay Preview** into **Applications** alongside ChatGPT.
+[Download the DMG from Releases](https://github.com/SI-RUI-ZHANG/Relay/releases), open it, and drag **Relay Preview** into **Applications** alongside ChatGPT.
 
 Open Relay and sign in with ChatGPT. Click **+** to add another account.
 
@@ -84,7 +84,7 @@ This beta requires file-based Codex sign-in. The app is signed locally and hasnâ
 Requires Swift 6 and the Xcode Command Line Tools.
 
 ```sh
-git clone https://github.com/SI-RUI-ZHANG/Relay-pre-public.git Relay
+git clone https://github.com/SI-RUI-ZHANG/Relay.git
 cd Relay
 make app
 open ".build/Relay Preview.app"

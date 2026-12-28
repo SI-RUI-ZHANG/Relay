@@ -72,7 +72,7 @@
 
 ## 安装
 
-从 [Releases](https://github.com/SI-RUI-ZHANG/Relay-pre-public/releases) 下载并打开 DMG，把 **Relay Preview** 拖到「应用程序」。ChatGPT 桌面版也需要装在这里。
+从 [Releases](https://github.com/SI-RUI-ZHANG/Relay/releases) 下载并打开 DMG，把 **Relay Preview** 拖到「应用程序」。ChatGPT 桌面版也需要装在这里。
 
 首次打开 Relay 时用 ChatGPT 登录，点 **+** 添加其他账号。
 
@@ -84,7 +84,7 @@
 需要 Swift 6 和 Xcode 命令行工具。
 
 ```sh
-git clone https://github.com/SI-RUI-ZHANG/Relay-pre-public.git Relay
+git clone https://github.com/SI-RUI-ZHANG/Relay.git
 cd Relay
 make app
 open ".build/Relay Preview.app"
